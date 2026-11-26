@@ -70,6 +70,10 @@ expand('נסענו לב״ב', { ambiguous: 'first' })
 
 את אותו המילון אפשר לחפש באתר: **[מילון ראשי תיבות של Aiterra](https://www.aiterra.co.il/tools/hebrew-acronyms)**.
 
+## גם בפייתון וכטבלה
+
+אותו מילון זמין גם כחבילת פייתון, `pip install hebrew-acronyms` ([PyPI](https://pypi.org/project/hebrew-acronyms/), [קוד](https://github.com/aiterra-il/hebrew-acronyms-python)), וכטבלה להורדה ב-[Hugging Face](https://huggingface.co/datasets/aiterra/hebrew-acronyms).
+
 ## תרומה
 
 חסרים ראשי תיבות או שיש טעות בפירוש? אפשר לפתוח [issue](https://github.com/aiterra-il/hebrew-acronyms/issues) או pull request לקובץ `data.js`.
@@ -83,3 +87,5 @@ expand('נסענו לב״ב', { ambiguous: 'first' })
 ## English
 
 A dictionary of 414 Hebrew acronyms (rashei teivot) with `lookup`, `search`, `findAcronyms` and `expand`, which turns acronyms such as צה״ל into full words (צבא הגנה לישראל) before the text goes to a TTS engine, voice agent or search index. It handles both gershayim (״) and ASCII quotes, strips nikud and recognises prefix letters (ו, ב, ה, ל, מ, ש, כ). It has no dependencies, works in Node 18+ and browsers, and ships TypeScript types. MIT, by [Aiterra](https://www.aiterra.co.il).
+
+The same dictionary is available for Python, `pip install hebrew-acronyms` ([PyPI](https://pypi.org/project/hebrew-acronyms/), [source](https://github.com/aiterra-il/hebrew-acronyms-python)), and as a table on [Hugging Face](https://huggingface.co/datasets/aiterra/hebrew-acronyms).
